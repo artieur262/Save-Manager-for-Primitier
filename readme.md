@@ -1,3 +1,4 @@
+/!\ This project is primarily done using AI so that I can develop my skills in using AI.
 # Primitier save manager
 
 This project provides a small graphical interface to organise Primitier saves by world, instead of being limited to the game's slots.
